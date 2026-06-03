@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Module 03 Practice Web Page</title>
+    <style>
+        /* CSS Requirements */
+        body {
+            background-color: #f0f4f8; /* Background color for body */
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        .custom-font {
+            font-family: 'Georgia', serif; /* Different font family for a paragraph */
+            color: #333333;
+        }
+        /* Hyperlink hover and focus pseudo classes */
+        a:hover {
+            color: #ff5722;
+            text-decoration: underline;
+        }
+        a:focus {
+            outline: 3px solid #ff9800;
+            background-color: #ffe0b2;
+        }
+        /* Table styles */
+        table, th, td {
+            border: 2px solid #2c3e50; /* Borders for table[cite: 4] */
+            border-collapse: collapse;
+            padding: 10px;
+        }
+        th {
+            background-color: #34495e; /* Separate background color for table headers[cite: 4] */
+            color: white;
+        }
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(1px, 1px, 1px, 1px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Skip Navigation Link (Page Anchor)[cite: 4] -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header>
+        <!-- Level 1 Heading[cite: 4] -->
+        <h1>Universal Design in Learning Environments</h1>
+    </header>
+
+    <main id="main-content">
+        <!-- Level 2 Heading 1[cite: 4] -->
+        <h2>Section 1: Foundations of Digital Accessibility</h2>
+        
+        <!-- Paragraph 1[cite: 4] -->
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <strong>This text is strongly emphasized for structural bolding requirements.</strong>[cite: 4]</p>
+        
+        <!-- Paragraph 2 with Custom Font[cite: 4] -->
+        <p class="custom-font">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. <em>This text is italicized to meet formatting requirements.</em>[cite: 4]</p>
+
+        <!-- Lists Requirements[cite: 4] -->
+        <h3>Key Accessibility Indicators:</h3>
+        <!-- Bulleted (Unordered) List[cite: 4] -->
+        <ul>
+            <li>Perceivable Content Layouts</li>
+            <li>Operable User Interfaces</li>
+            <li>Understandable Systems</li>
+        </ul>
+
+        <!-- Numbered (Ordered) List[cite: 4] -->
+        <ol>
+            <li>Analyze user needs sequentially.</li>
+            <li>Implement semantic HTML tags.</li>
+            <li>Validate with accessibility checkers.</li>
+        </ol>
+
+        <!-- External Link with Target Attribute[cite: 4] -->
+        <p>To learn more about web standards, visit the official <a href="https://www.w3.org" target="_blank">W3C Website</a>.[cite: 4]</p>
+
+        <!-- Simple Image with Alt Attribute[cite: 4] -->
+        <h3>Simple Graphic Representation</h3>
+        <img src="https://via.placeholder.com/150" alt="A simple blue square showing placeholder corporate graphic matrix">[cite: 4]
+
+        <hr>
+
+        <!-- Level 2 Heading 2[cite: 4] -->
+        <h2>Section 2: Complex Elements and Data Organization</h2>
+        
+        <!-- Paragraph 3[cite: 4] -->
+        <p>Subscript and superscript examples are integrated here to demonstrate scientific notation: H<sub>2</sub>O and E=mc<sup>2</sup>.[cite: 4]</p>
+
+        <!-- Complex Image with ARIA Long Description[cite: 4] -->
+        <h3>Complex Data Chart</h3>
+        <img src="https://via.placeholder.com/300x150" alt="Line chart showing user engagement metrics from 2024 to 2026." aria-describedby="chart-details">[cite: 4]
+        <div id="chart-details" class="visually-hidden">
+            Detailed long description using ARIA: The line chart illustrates a steady 15% increase in screen reader utility over a 24-month period, peaking at 85% adoption rate by mid-2026.[cite: 4]
+        </div>
+
+        <!-- Accessible Data Table (3x3 minimum, scope attributes included)[cite: 4] -->
+        <h3>Course Conformance Matrix</h3>
+        <table>
+            <caption>WCAG Conformance Checkpoints</caption>
+            <tr>
+                <th scope="col">Standard Level</th>
+                <th scope="col">Core Technical Element</th>
+                <th scope="col">Target Timeline</th>
+            </tr>
+            <tr>
+                <th scope="row">Level A</th>
+                <td>Text Alternatives (1.1.1)</td>
+                <td>Module 02 Baseline</td>
+            </tr>
+            <tr>
+                <th scope="row">Level AA</th>
+                <td>Headings and Labels (2.4.6)</td>
+                <td>Module 03 Execution</td>
+            </tr>
+        </table>
+
+        <!-- Web Form Elements (3 elements, 2 different types minimum)[cite: 4] -->
+        <h3>Submit Learning Feedback</h3>
+        <form action="#" method="post">
+            <!-- Form Element 1: Text Field[cite: 4] -->
+            <label id="user-name-label" for="user-name">Your Name:</label>
+            <input type="text" id="user-name" name="user-name" aria-labelledby="user-name-label"><br><br>
+
+            <!-- Form Element 2: Checkbox[cite: 4] -->
+            <input type="checkbox" id="confirm-review" name="confirm-review">
+            <label for="confirm-review">I have verified my HTML code formatting.</label><br><br>
+
+            <!-- Form Element 3: Button[cite: 4] -->
+            <button type="submit">Submit Assignment Data</button>
+        </form>
+    </main>
+</body>
+</html>
